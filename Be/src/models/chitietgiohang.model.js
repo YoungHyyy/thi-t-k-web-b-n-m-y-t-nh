@@ -76,7 +76,7 @@ ChiTietGioHang.updateSoLuong = (MaGioHang, MaSanPham, SoLuong, callback) => {
 
 // 🔹 Xóa
 ChiTietGioHang.delete = (MaChiTiet, callback) => {
-  const sql = 'DELETE FROM ChiTietGioHang WHERE MaChiTiet = ?';
+  const sql = 'DELETE FROM ChiTietGioHang WHERE MaChiTiet  = ?';
   db.query(sql, [MaChiTiet], (err, result) => {
     if (err) return callback(err, null);
     callback(null, result);

@@ -9,6 +9,6 @@ router.post('/', controller.create);
 router.put('/:MaChiTiet', controller.update);
 router.put('/giohang/:MaGioHang/sanpham/:MaSanPham', controller.updateSoLuong);
 router.delete('/:MaChiTiet', controller.delete);
-router.delete('/giohang/:MaGioHang', controller.deleteByMaGioHang);
+router.delete('/:MaGioHang/clear', controller.deleteByMaGioHang);
 
 module.exports = router;
